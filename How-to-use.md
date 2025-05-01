@@ -32,14 +32,17 @@ npm run dev
 ### Endpoints
 
 #### Checkout generation
-// Example body
+`quantity` is optional and defaults to 1
+
+`user_id` must be unique, otherwise you will overwrite data
+```json
 {
   "email": "email@example.com",
-  "userId": "0123456789", // can be anything as long as it's a string. Must be unique.
+  "userId": "0123456789",
   "lineItems": [
     {
-      "id": "prod_****" // Your product id from stripe
-      "quantity": 1 // optional: will default to 1
+      "id": "prod_****"
+      "quantity": 1
     }
   ]
 }
