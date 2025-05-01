@@ -31,11 +31,7 @@ npm run dev
 
 ### Endpoints
 
-```
-POST /api/checkout
-```
-
-```json
+#### Checkout generation
 // Example body
 {
   "email": "email@example.com",
@@ -49,13 +45,13 @@ POST /api/checkout
 }
 ```
 
+#### User endpoints
 ```
 GET /api/user/:userId
 GET /api/user/:stripeCustomerId
 ```
-
+#### Example output
 ```json
-// Output
 {
   "data": {
     "customerId": "cus_*******",
